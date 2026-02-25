@@ -67,7 +67,7 @@ This project is built using the following technologies:
 |:--|:--|:--|
 | **Rakesh Kr. Dey** | 👨‍💻 MERN Stack Developer | [@rakesh-dey-013](https://github.com/rakesh-dey-013) |
 | **Debasis Ruidas** | 🧑‍💻 MERN Stack Developer | [@debasis098](https://github.com/Debasis098) |
-
+| **Debasis Ruidas** | 🧑‍💻 MERN Stack Developer | [@shubha0007](https://github.com/shubha0007) |
 ---
 
 💬 *Together, we built Learnify — a smart platform to make learning simpler, faster, and more enjoyable for everyone.*
